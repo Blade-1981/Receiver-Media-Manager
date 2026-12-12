@@ -112,7 +112,11 @@ Das Programm schreibt ein Protokoll in `Receiver-Media-Manager.log` (der Name fo
 - Kopiergeschützte (verschlüsselte) Sendungen werden **nicht** entschlüsselt. Das Programm kopiert die Daten genau so, wie sie der Receiver liefert.
 - Die `DESC`-Datei enthält zusätzliche Informationen zur Aufnahme. Sie wird unverändert als Rohdatei kopiert und weder entschlüsselt noch ausgewertet.
 
-## 9. Lizenz und Rechtliches
+## 9. Unterstützung
+
+Wenn Ihnen dieses Tool nützt, können Sie die [Weiterentwicklung unterstützen](https://buymeacoffee.com/blade_1981). Das ist freiwillig und begründet keinen Anspruch auf Leistungen oder Support.
+
+## 10. Lizenz und Rechtliches
 
 ### Lizenz
 

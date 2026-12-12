@@ -112,7 +112,11 @@ The program writes a log to `Receiver-Media-Manager.log` (the name follows the s
 - Copy-protected (encrypted) broadcasts are **not** decrypted. The program copies the data exactly as the receiver delivers it.
 - The `DESC` file contains additional information about the recording. It is copied unchanged as a raw file and neither decrypted nor evaluated.
 
-## 9. License and legal
+## 9. Support
+
+If you find this tool useful, you can [support its development](https://buymeacoffee.com/blade_1981). This is voluntary and does not entitle you to any services or support.
+
+## 10. License and legal
 
 ### License
 
