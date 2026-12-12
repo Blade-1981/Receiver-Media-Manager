@@ -152,7 +152,6 @@ Da die Entwicklung teilweise mithilfe von KI erfolgte, kann die Herkunft sämtli
 Sollten Rechteinhaber der Ansicht sein, dass Teile dieses Projekts ihre Urheber- oder sonstigen Rechte verletzen, bitte ich um eine Mitteilung mit Angabe der betroffenen Inhalte und der geltend gemachten Rechte (z. B. über mein GitHub-Profil).
 Ich werde solche Hinweise zeitnah prüfen und gegebenenfalls betroffene Inhalte entfernen, ersetzen oder die Veröffentlichung bis zur Klärung vorübergehend aussetzen.
 Vielen Dank für einen respektvollen Umgang mit den Rechten Dritter.
-
 ---
 
 Required Notice: Copyright (c) 2026 Blade-1981 (https://github.com/Blade-1981)
