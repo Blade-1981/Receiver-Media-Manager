@@ -1,0 +1,8 @@
+*.log
+*.pcap
+*.pcapng
+*.ts
+*.DESC
+*.MKS
+__pycache__/
+*.pyc
