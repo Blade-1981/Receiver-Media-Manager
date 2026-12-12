@@ -152,7 +152,6 @@ Because the development was partly AI-assisted, the origin of every individual p
 If rights holders believe that parts of this project infringe their copyright or other rights, I ask them to notify me, stating the affected content and the rights claimed (e.g. via my GitHub profile).
 I will review such notices promptly and, where appropriate, remove or replace the affected content or temporarily suspend the publication until the matter is resolved.
 Thank you for respecting the rights of others.
-
 ---
 
 Required Notice: Copyright (c) 2026 Blade-1981 (https://github.com/Blade-1981)
